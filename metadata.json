@@ -1,0 +1,5 @@
+{
+  "name": "SureSave",
+  "description": "A smart personal finance dashboard helping you track expenses, set savings goals, and get AI-powered financial advice using Gemini.",
+  "requestFramePermissions": []
+}
